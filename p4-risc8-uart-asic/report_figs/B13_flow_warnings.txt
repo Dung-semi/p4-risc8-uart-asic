@@ -1,0 +1,14 @@
+                    * min_ss_100C_1v60                                          
+                    * nom_ss_100C_1v60                                          
+[10:17:48] WARNING  [Checker.SetupViolations] Setup violations found flow.py:701
+                    * max_ss_100C_1v60                                          
+                    * min_ss_100C_1v60                                          
+                    * nom_ss_100C_1v60                                          
+[10:17:48] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+                    * max_ss_100C_1v60                                          
+                    * min_ss_100C_1v60                                          
+                    * nom_ss_100C_1v60                                          
+[10:17:48] WARNING  [Checker.MaxCapViolations] Max Cap violations    flow.py:701
+                    * max_ss_100C_1v60                                          
+                    * min_ss_100C_1v60                                          
+                    * nom_ss_100C_1v60                                          

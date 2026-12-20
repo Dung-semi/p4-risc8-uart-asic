@@ -1,0 +1,49 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Thu Nov 26 02:04:24 2026
+[*]
+[dumpfile] "/home/lekydung/p4-risc8-uart-asic/sim/tb_risc8_uart.vcd"
+[dumpfile_mtime] "Thu Nov 26 01:52:20 2026"
+[dumpfile_size] 283210
+[savefile] "/home/lekydung/p4-risc8-uart-asic/demo.gtkw"
+[timestart] 176000
+[size] 1000 600
+[pos] -1 -1
+*-20.200001 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_risc8_uart.
+[treeopen] tb_risc8_uart.dut.
+[sst_width] 297
+[signals_width] 142
+[sst_expanded] 1
+[sst_vpaned_height] 157
+@28
+tb_risc8_uart.dut.clk
+tb_risc8_uart.dut.rst_n
+@22
+tb_risc8_uart.dut.pc[7:0]
+tb_risc8_uart.dut.instr[15:0]
+tb_risc8_uart.dut.mem_addr[7:0]
+tb_risc8_uart.dut.mem_wdata[7:0]
+@28
+tb_risc8_uart.dut.mem_we
+tb_risc8_uart.dut.mem_re
+@22
+tb_risc8_uart.dut.mem_rdata[7:0]
+@28
+tb_risc8_uart.dut.tx_busy
+tb_risc8_uart.dut.uart_tx
+tb_risc8_uart.dut.u_uart_rx.rx
+tb_risc8_uart.dut.u_uart_rx.rx_meta
+tb_risc8_uart.dut.u_uart_rx.rx_sync
+tb_risc8_uart.dut.u_uart_rx.state[1:0]
+@22
+tb_risc8_uart.dut.u_uart_rx.shreg[7:0]
+@28
+tb_risc8_uart.dut.u_uart_rx.done
+@22
+tb_risc8_uart.dut.u_uart_rx.data[7:0]
+tb_risc8_uart.dut.rx_buf[7:0]
+@28
+tb_risc8_uart.dut.rx_valid
+[pattern_trace] 1
+[pattern_trace] 0

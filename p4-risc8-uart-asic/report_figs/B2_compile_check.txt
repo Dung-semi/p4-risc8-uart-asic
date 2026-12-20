@@ -1,0 +1,7 @@
+iverilog -g2005 -Wall alu.v -> exit 0
+iverilog -g2005 -Wall regfile.v -> exit 0
+iverilog -g2005 -Wall data_ram.v -> exit 0
+iverilog -g2005 -Wall uart_tx.v -> exit 0
+iverilog -g2005 -Wall uart_rx.v -> exit 0
+iverilog -g2005 -Wall risc8_core.v alu.v regfile.v -> exit 0
+iverilog -g2005 -Wall src/*.v -> exit 0

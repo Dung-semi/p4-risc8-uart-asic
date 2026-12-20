@@ -1,0 +1,7 @@
+     1239 1.41E+04 cells
+   Chip area for module '\risc8_uart_top': 14139.811200
+     of which used for sequential elements: 8276.688000 (58.53%)
+      174 4.35E+03   sky130_fd_sc_hd__dfrtp_1
+        3   78.826   sky130_fd_sc_hd__dfstp_2
+      128 3.84E+03   sky130_fd_sc_hd__edfxtp_1
+flip-flops total = 305

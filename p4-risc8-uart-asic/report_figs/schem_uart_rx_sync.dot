@@ -1,0 +1,22 @@
+digraph "uart_rx" {
+label="uart_rx";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="clk", color="black", fontcolor="black" ];
+n2 [ shape=octagon, label="rst_n", color="black", fontcolor="black" ];
+n3 [ shape=octagon, label="rx", color="black", fontcolor="black" ];
+n4 [ shape=diamond, label="rx_meta", color="black", fontcolor="black" ];
+n5 [ shape=diamond, label="rx_sync", color="black", fontcolor="black" ];
+{ rank="source"; n1; n2; n3;}
+{ rank="sink";}
+c10 [ shape=record, label="{{<p6> ARST|<p7> CLK|<p8> D}|$91\n$adff|{<p9> Q}}",  ];
+c11 [ shape=record, label="{{<p6> ARST|<p7> CLK|<p8> D}|$92\n$adff|{<p9> Q}}",  ];
+n1:e -> c10:p7:w [color="black", fontcolor="black", label=""];
+n1:e -> c11:p7:w [color="black", fontcolor="black", label=""];
+n2:e -> c10:p6:w [color="black", fontcolor="black", label=""];
+n2:e -> c11:p6:w [color="black", fontcolor="black", label=""];
+n3:e -> c10:p8:w [color="black", fontcolor="black", label=""];
+c10:p9:e -> n4:w [color="black", fontcolor="black", label=""];
+n4:e -> c11:p8:w [color="black", fontcolor="black", label=""];
+c11:p9:e -> n5:w [color="black", fontcolor="black", label=""];
+}

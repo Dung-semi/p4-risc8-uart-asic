@@ -1,0 +1,46 @@
+B13 summary - RUN_2026-11-25_10-12-02 (LibreLane 3.0.17, tt = nom_tt_025C_1v80)
+========================================================================
+Die area              : 33761.1 um^2  (box 178.46 x 189.18 um)
+Core area             : 27705.3 um^2
+Utilization           : 0.8641  (stdcell: 0.8641)
+Instances (total)     : 3520
+  std cells           : 2193
+  class:sequential_cell               : 309
+  class:multi_input_combinational_cell: 923
+  class:timing_repair_buffer          : 481
+  class:clock_buffer                  : 49
+  class:fill_cell                     : 1327
+  class:tap_cell                      : 378
+  class:antenna_cell                  : 20
+Wire length (route)   : 74098 um   (global route 109848 um)
+Power total (tt)      : 0.005296 W
+  power__internal__total    : 0.00406581 W
+  power__switching__total   : 0.00123003 W
+  power__leakage__total     : 3.66756e-08 W
+
+Violations per corner
+corner                 max fanout  max slew  max cap  setup vio  hold vio
+max_ff_n40C_1v95               15         0        0          0         0
+max_ss_100C_1v60               15        29        3        353         0
+max_tt_025C_1v80               15         0        0          0         0
+min_ff_n40C_1v95               15         0        0          0         0
+min_ss_100C_1v60               15        20        2        257         0
+min_tt_025C_1v80               15         0        0          0         0
+nom_ff_n40C_1v95               15         0        0          0         0
+nom_ss_100C_1v60               15        20        2        329         0
+nom_tt_025C_1v80               15         0        0          0         0
+ALL (worst-case)               15        29        3        939         0
+
+Worst slack per corner (ns)
+max_ff_n40C_1v95       setup 2.258   hold 0.111
+max_ss_100C_1v60       setup -2.758   hold 0.345
+max_tt_025C_1v80       setup 0.852   hold 0.318
+min_ff_n40C_1v95       setup 2.406   hold 0.103
+min_ss_100C_1v60       setup -2.453   hold 0.378
+min_tt_025C_1v80       setup 1.017   hold 0.308
+nom_ff_n40C_1v95       setup 2.328   hold 0.106
+nom_ss_100C_1v60       setup -2.597   hold 0.364
+nom_tt_025C_1v80       setup 0.943   hold 0.312
+
+Lint: errors 0, warnings 446
+DRC: route 0, magic 0, klayout 0; LVS 0; antenna nets 0

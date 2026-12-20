@@ -1,0 +1,4 @@
+==================== SUMMARY =======================================
+Setup  WNS =    1.313 ns   TNS =    0.000 ns
+Hold   WNS =    0.115 ns   TNS =    0.000 ns
+TIMING MET at 200 MHz (WNS >= 0, TNS = 0)

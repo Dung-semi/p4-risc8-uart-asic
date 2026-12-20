@@ -1,0 +1,2 @@
+asm8: 52 instructions -> src/prog_rom.v
+diff vs reference prog_rom.v: identical

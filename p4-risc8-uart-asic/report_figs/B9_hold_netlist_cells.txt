@@ -1,0 +1,10 @@
+8547-    .D(uart_rx),
+8548:    .Q(\u_uart_rx.rx_meta ),
+8551-  sky130_fd_sc_hd__dfrtp_1 _2154_ (
+8552-    .CLK(clk),
+8553-    .D(_0174_),
+8648-    .CLK(clk),
+8649:    .D(\u_uart_rx.rx_meta ),
+8650-    .Q(\u_uart_rx.rx_sync ),
+8653-  sky130_fd_sc_hd__dfrtp_1 _2171_ (
+8654-    .CLK(clk),
